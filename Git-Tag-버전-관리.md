@@ -1,1 +1,1 @@
-Semantic Versioning 2.0.0 (URL : https://semver.org/lang/ko/)을 기준으로 버전관리를 진행합니다.
+Semantic Versioning 2.0.0 (URL : https://semver.org/lang/ko/ )을 기준으로 버전관리를 진행합니다.
